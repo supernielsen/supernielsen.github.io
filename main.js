@@ -101,7 +101,7 @@
             <span style="color: var(--term-success)">RESULT: 100% facts-based output. Hallucinations: 0%.</span>`),
         'philosophy': () => printText(`"Leadership is about playing your team good. A leader with poor employees is simply a poor leader."`, "info"),
         'coffee-status': () => printHTML(`Machine: <span style="color: var(--term-success)">OK</span>. | Beans: Dark Roast. | Logic: Enabled.`),
-        'contact': () => printHTML(`Email: <a href='mailto:supernielsen@mensa.dk' style='color:var(--term-info)'>supernielsen@mensa.dk</a><br>LinkedIn: <a href='https://www.linkedin.com/in/patrickmosskovnielsen/' target='_blank' rel='noopener noreferrer' style='color:var(--term-info)'>Patrick Mosskov Nielsen</a>`),
+        'contact': () => printHTML(`Email: <a href='mailto:patrick@mosskovnielsen.dk' style='color:var(--term-info)'>patrick@mosskovnielsen.dk</a><br>LinkedIn: <a href='https://www.linkedin.com/in/patrickmosskovnielsen/' target='_blank' rel='noopener noreferrer' style='color:var(--term-info)'>Patrick Mosskov Nielsen</a>`),
         'cv': () => simulateLoading(),
         'clear': () => els.termOutput.innerHTML = "",
         'exit': () => toggleTerminal(false),
